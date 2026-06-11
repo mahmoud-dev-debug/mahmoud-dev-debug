@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Mahmoud Yacoub 👋
 
-<!--
-**mahmoud-dev-debug/mahmoud-dev-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Web Application Developer
 
-Here are some ideas to get you started:
+I build custom web applications and database-driven business tools using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* HTML
+* CSS
+* JavaScript
+* PHP
+* MySQL
+
+### Current Focus
+
+* Web application development
+* Business tools and dashboards
+* Database systems
+* Full-stack projects
+* Freelancing
+
+### Featured Project
+
+#### Resume Builder Web Application
+
+A responsive web application that allows users to create and manage professional resumes.
+
+Features:
+
+* User registration and login
+* Resume creation and editing
+* Form validation
+* Responsive design
+* Database integration with MySQL
+
+### Goals for 2026
+
+* Build a strong freelance portfolio
+* Complete real-world client projects
+* Expand into AI-powered web applications
+* Launch software products
